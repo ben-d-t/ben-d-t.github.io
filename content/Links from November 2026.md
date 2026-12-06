@@ -16,7 +16,8 @@ draft: false
 
 6: [WorldCraft: the entire Earth at 1:1 scale in Minecraft](https://www.worldcraft.gg/) -- I'm trying to think bigger.
 
-7: [Simon Sarris](https://x.com/simonsarris/status/2124671594437955951) -- "but you should say thank you to the chisel, and you should say thank you to the stone."
+7:
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">but you should say thank you to the chisel, and you should say thank you to the stone <a href="https://t.co/U2Z1R9BPEG">https://t.co/U2Z1R9BPEG</a></p>&mdash; Simon Sarris (@simonsarris) <a href="https://x.com/simonsarris/status/2124671594437955951?ref_src=twsrc%5Etfw">November 23, 2026</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 8: [ForeverSongs](https://foreversongs.com) -- AI-generated songs, charging a $29 base price and upselling "rush delivery" while not mentioning "AI" anywhere on the page. Maybe the best landing page funnel I've ever seen. Allegedly a million sold.
 
