@@ -17,6 +17,8 @@ date: 1/1/1997
 - [[chief-of-staff|Chief of Staff]]
 
 **More** ~ Some other writing to share:
+- [[Links from November 2026]]
+- [[Links from July 2026]]
 - [[Links from March to June 2026]]
 - [[Links from February 2026]]
 - [[Links from January 2026]]
